@@ -1,0 +1,49 @@
+# 🧠 Deep Learning Models
+*.h5
+*.pth
+*.pt
+*.tflite
+*.onnx
+*.weights
+*.pb
+
+# 🐍 Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+.env
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 📓 Jupyter Notebooks
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# 📂 Datasets & Large Folders
+# Ignoring large image datasets to keep the repo clean
+**/images/
+**/data/
+
+# 🖥️ OS Specific
+.DS_Store
+.DS_Store?
+._*
+Thumbe.db
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# 🚀 IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 📉 Training Logs & Artifacts
+*.log
+training_history.png
+confusion_matrix.png
